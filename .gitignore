@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.build-tmp/
+still-*.png
+seg*.mp4
+pad.wav
+vo_mix.wav
